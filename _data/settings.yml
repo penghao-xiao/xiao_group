@@ -62,6 +62,29 @@ people:
       image: "assets/img/Person_Image_Placeholder.png",
     }
 
+undergrads:
+  - {
+      name: "Ian Monchesky",
+      role: "Undergraduate Student",
+      department: "Physics & Atmospheric Science",
+      institution: "Dalhousie University",
+      image: "assets/img/Person_Image_Placeholder.png",
+    }
+  - {
+      name: "John Townson-Carolan",
+      role: "Undergraduate Student",
+      department: "Physics & Atmospheric Science",
+      Instituation: "Dalhousie University",
+      image: "assets/img/Person_Image_Placeholder.png",
+    }
+  - {
+      name: "Jack Woodland",
+      role: "Undergraduate Student",
+      department: "Math & Computer Science",
+      institution: "Dalhousie University",
+      image: "assets/img/Person_Image_Placeholder.png",
+    }
+
 alumni:
   - {
       name: "Yi Wang",
