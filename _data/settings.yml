@@ -18,6 +18,32 @@ people:
       image: "assets/img/primary-investigator.jpg",
       url: "primary-investigator",
     }
+
+  - {
+      name: "Jagannath Mantha",
+      role: "Postdoctoral Researcher",
+      department: "Physics & Atmospheric Science",
+      institution: "Dalhousie University",
+      office: "Dunn Building 243",
+      image: "assets/img/Person_Image_Placeholder.png",
+    }
+  - {
+      name: "Isaac Onyango",
+      role: "Postdoctoral Researcher",
+      department: "Physics & Atmospheric Science",
+      institution: "Dalhousie University",
+      office: "Dunn Building 243",
+      image: "assets/img/Person_Image_Placeholder.png",
+    }
+  - {
+      name: "Mohammad Rafiee Diznab",
+      role: "Postdoctoral Researcher",
+      department: "Physics & Atmospheric Science",
+      institution: "Dalhousie University",
+      image: "assets/img/Person_Image_Placeholder.png",
+    }
+
+PhDs:
   #- {name: 'Shivam Beniwal', role: 'PhD Student', department: 'Physics & Atmospheric Science', institution: 'Dalhousie University', email: 'Shivam.Beniwal@dal.ca', office: 'Dunn Building 243', image: 'assets/img/shivam-beniwal.jpg', url: 'shivam-beniwal'}
   - {
       name: "Harold Smith Perez",
@@ -46,19 +72,10 @@ people:
       image: "assets/img/Person_Image_Placeholder.png",
     }
   - {
-      name: "Jagannath Mantha",
-      role: "Postdoctoral Researcher",
+      name: "Samuel Reji",
+      role: "PhD Student",
       department: "Physics & Atmospheric Science",
       institution: "Dalhousie University",
-      office: "Dunn Building 243",
-      image: "assets/img/Person_Image_Placeholder.png",
-    }
-  - {
-      name: "Isaac Onyango",
-      role: "Postdoctoral Researcher",
-      department: "Physics & Atmospheric Science",
-      institution: "Dalhousie University",
-      office: "Dunn Building 243",
       image: "assets/img/Person_Image_Placeholder.png",
     }
 
